@@ -11,9 +11,9 @@ The matrix class implements the matrix object, operations and different methods 
 # Methods
 ## Non-static Methods
 * `Matrix GetMatrixWithoutColumn(int num)`
-> Returns new matrix without i column, i = `num`.
+> For `num < _m && num >= 0` returns new matrix without i column, i = `num`.
 * `Matrix GetMatrixWithoutRow(int num)`
-> Returns new matrix without i row, i = `num`.
+> For `num < _n && num >= 0` returns new matrix without i row, i = `num`.
 * `double Determinant()`
 > For square matrix counts a determinant.
 * `Matrix Transpose()`
@@ -40,4 +40,5 @@ The matrix class implements the matrix object, operations and different methods 
 ## Override Methods
 * `string ToString()`
 > Convert matrix to string.
-# Operations
+# Operators
+* `matrix[int i, int j]`

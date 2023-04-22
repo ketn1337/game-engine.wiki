@@ -7,7 +7,7 @@ The matrix class implements the matrix object, operations and different methods 
 > Generates a matrix with `Size = (n, m)` with values in data. One list in data its one row in matrix.
 # Properties
 * `(int, int) Size`
-> Returns size of matrix (n * m).
+> Returns size of matrix [n ⨯ m].
 # Methods
 ## Non-static Methods
 * `Matrix GetMatrixWithoutColumn(int num)`

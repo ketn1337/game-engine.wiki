@@ -42,3 +42,6 @@ The matrix class implements the matrix object, operations and different methods 
 > Convert matrix to string.
 # Operators
 * `matrix[int i, int j]`
+> For `(i >= 0 && i < _n) && (j >= 0 && j < _m)` returns i and j element of matrix and replaces i and j element with a given value, type of value is float.
+* `matrix[int i]`
+> For `(i >= 0 && i < _n)` returns i row of matrix as matrix and replaces i row of matrix with a given value, type of value is Matrix.

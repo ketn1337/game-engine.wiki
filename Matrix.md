@@ -21,3 +21,4 @@ The matrix class implements the matrix object, operations and different methods 
 > For square matrix with non zero determinant returns new inverse matrix.
 * `float BiLinearForm(Vector v1, Vector v2)`
 > Returns float value of bilinear form, defined by matrix, with `v1` and `v2` as inputs.
+## Static Methods

@@ -1,19 +1,19 @@
 # Overview
 The matrix class implements the matrix object, operations and different methods on matrices
 # Constructors
-* `Matrix(int n, int m)`
-> Generates a null matrix with `Size = (n, m)`.
-* `Matrix(int n, int m, List<List<float>> data)`
-> Generates a matrix with `Size = (n, m)` with values in data. One list in data its one row in matrix.
+* `Matrix(int rows, int columns)`
+> Generates a null matrix with `Size = (rows, columns)`.
+* `Matrix(int rows, int columns, List<List<float>> data)`
+> Generates a matrix with `Size = (rows, columns)` with values in data. One list in data its one row in matrix.
 # Properties
 * `(int, int) Size`
-> Returns size of matrix [n ⨯ m].
+> Returns size of matrix [`rows` ⨯ `columns`].
 # Methods
 ## Non-static Methods
 * `Matrix GetMatrixWithoutColumn(int num)`
-> For `num < _m && num >= 0` returns new matrix without i column, i = `num`.
+> For `num < columns && num >= 0` returns new matrix without i column, i = `num`.
 * `Matrix GetMatrixWithoutRow(int num)`
-> For `num < _n && num >= 0` returns new matrix without i row, i = `num`.
+> For `num < rows && num >= 0` returns new matrix without i row, i = `num`.
 * `double Determinant()`
 > For square matrix counts a determinant.
 * `Matrix Transpose()`
@@ -45,3 +45,15 @@ The matrix class implements the matrix object, operations and different methods 
 > For `(i >= 0 && i < _n) && (j >= 0 && j < _m)` returns i and j element of matrix and replaces i and j element with a given value, type of value is float.
 * `matrix[int i]`
 > For `(i >= 0 && i < _n)` returns i row of matrix as matrix and replaces i row of matrix with a given value, type of value is Matrix.
+* `matrix1 + matrix2`
+> For same matrices returns their sum.
+* `matrix1 - matrix2`
+> For same matrices returns their difference.
+* `matrix1 * matrix2`
+> For `matrix1._columns = matrix2._rows` returns their multiplication.
+* `matrix * scalar` or `scalar * matrix`
+> Returns a matrix multiplied by a scalar.
+* `matrix / scalar`
+> Returns a matrix multiplied by (1 / scalar).
+* `matrix1 / matrix2`
+> Returns m1 * m2.Inverse().

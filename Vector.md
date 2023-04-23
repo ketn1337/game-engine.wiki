@@ -37,4 +37,4 @@ The Vector class implements the vector object, operations and different methods 
 * `vector * scalar` or `scalar * vector`
 > Returns a vector multiplied by a scalar.
 * `vector / scalar`
-> For `scalar != 0` returns `vector * (1 / scalar)`.
+> For `scalar != 0` returns a vector multiplied by (1 / scalar).

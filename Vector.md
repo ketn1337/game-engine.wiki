@@ -22,4 +22,19 @@ The Vector class implements the vector object, operations and different methods 
 > Returns `this.AsMatrix.Transpose`.
 ## Override methods
 * `string ToString()`
-> a
+> Convert vector to string.
+# Operators
+* `vector[int i]`
+> For `i >= 0 && i < _dim` returns i element of a vector and replace i element with a given value.
+* `vector1 % vector2`
+> Returns `v1.ScalarProduct(v2)`.
+* `vector1 ^ vector2`
+> Returns `v1.VectorProduct(v2)`.
+* `vector1 + vector2`
+> For the same dimensions of vectors returns their sum.
+* `vector1 - vector2`
+> For the same dimensions of vectors returns their difference.
+* `vector * scalar` or `scalar * vector`
+> Returns a vector multiplied by a scalar.
+* `vector / scalar`
+> For `scalar != 0` returns `vector * (1 / scalar)`.

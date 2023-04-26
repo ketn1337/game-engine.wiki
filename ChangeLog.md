@@ -2,7 +2,7 @@
 ## Rework lab1
 * Tests done for classes Matrix, Vector, Point, VectorSpace and CoordinateSystem.
 * Method `ScalarProduct` in class Vector realized by using method `BilinearForm`.
-* Added exceptions: for constructor in class Matrix, for reference by index in class Matrix, for constructor in class VectorSpace, for method `ScalarProduct` and `AsVector` in class VectorSpace.
+* Added some exceptions: for constructor in class Matrix, for reference by index in class Matrix, for constructor in class VectorSpace, for method `ScalarProduct` and `AsVector` in class VectorSpace.
 * Added new private field in class VectorSpace - `_dimOfVectors`. It is using for same dimensions of vectors.
 * Added new properties in class CoordinateSystem:
 - `InitialPt` - returns initial point.

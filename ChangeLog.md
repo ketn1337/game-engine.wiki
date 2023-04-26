@@ -6,6 +6,7 @@
 * Added new private field in class VectorSpace - `_dimOfVectors`. It is using for same dimensions of vectors.
 * Added new properties in class CoordinateSystem:
 > `InitialPt` - returns initial point.
+
 > `Basis` - returns basis.
 * Method `AsVector` in class VectorSpace now returns Vector object.
 ## lab2

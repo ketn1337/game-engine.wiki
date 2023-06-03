@@ -1,6 +1,6 @@
 # Overview
 Describes the list of entities.
-# `#0969DA` Constructor
+# Constructor
 * `EntitiesList(List<Entity> entities)`
 > Generetes the list of given entities.
 # Properties
@@ -12,6 +12,6 @@ Describes the list of entities.
 * `Remove(Entity entity)`
 > Remove the given entity from the list.
 * `Get(Identifier identifiers)`
-> R> eturns the entity with given ID.
+> Returns the entity with given ID.
 * `Exec(Action<Entity> func)`
 > Applies the given function for all entities in the list.

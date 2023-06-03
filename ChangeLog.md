@@ -1,7 +1,8 @@
 # 02.06.2023
 * Added classes `Ray`, `Identifier`, `Entity`, `EntitiesList`, `Game`, `GameObject`, `GameCamera`.
-* Added checker in constructor of the vector space.
+* Added checker in constructor of the vector space and tests for checker.
 * Method `GetRotationMatrix` get axes with type (int, int) - tuple. 
+* Added `VectorProductTest` in `VectorSpaceTests`.
 # lab2
 ## Rework lab1
 * Tests done for classes Matrix, Vector, Point, VectorSpace and CoordinateSystem.
